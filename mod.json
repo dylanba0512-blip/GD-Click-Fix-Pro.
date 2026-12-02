@@ -1,0 +1,11 @@
+{
+  "geode": "v1.9.1",
+  "gd": {
+    "android": "2.2081"
+  },
+  "id": "clickfix.pro",
+  "name": "GD Click Fix Pro",
+  "version": "v1.0.0",
+  "developer": "Dylan",
+  "description": "Asistente de precisión de clics en español"
+}
